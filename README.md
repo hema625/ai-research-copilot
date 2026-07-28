@@ -1,4 +1,3 @@
-# ai-research-copilot
 # AI Research & Knowledge Copilot
 
 An enterprise-grade **Agentic AI platform** that combines Retrieval-Augmented
